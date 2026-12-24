@@ -5,3 +5,4 @@ pyogrio
 folium
 streamlit-folium
 openpyxl
+gunicorn
